@@ -5,3 +5,8 @@ opencv-python
 numpy
 pillow
 python-multipart
+motor
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+email-validator
